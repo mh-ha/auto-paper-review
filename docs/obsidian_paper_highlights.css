@@ -1,0 +1,53 @@
+/* Obsidian CSS snippet for auto_review paper highlight spans.
+   Put this file in <vault>/.obsidian/snippets/ and enable it from
+   Settings > Appearance > CSS snippets. */
+
+.paper-hl {
+  border-radius: 3px;
+  padding: 0.05em 0.16em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+a.paper-hl,
+.paper-hl a {
+  color: var(--link-color);
+  text-decoration-color: var(--link-color);
+}
+
+.paper-review-highlights.markdown-preview-view h2,
+.paper-review-highlights.markdown-preview-view h3,
+.paper-review-highlights.markdown-preview-view h4,
+.paper-review-highlights.markdown-preview-view h5,
+.paper-review-highlights.markdown-preview-view h6 {
+  display: inline-block;
+  background: rgba(255, 250, 173, 0.55);
+  border-radius: 3px;
+  padding: 0.05em 0.16em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.paper-hl-yellow {
+  background: rgba(255, 250, 173, 0.55);
+}
+
+.paper-hl-grey {
+  background: rgba(230, 230, 230, 0.65);
+}
+
+.paper-hl-blue {
+  background: rgba(184, 214, 255, 0.55);
+}
+
+.paper-hl-orange {
+  background: rgba(255, 209, 158, 0.55);
+}
+
+.paper-hl-purple {
+  background: rgba(220, 194, 255, 0.55);
+}
+
+.paper-hl-red {
+  background: rgba(255, 179, 179, 0.55);
+}

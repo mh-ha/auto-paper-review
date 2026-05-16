@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated paper artifacts
+papers/
+examples/**/paper.pdf
+examples/**/*_highlighted.pdf
+examples/**/figures/
+examples/**/paper_blocks.*
+examples/**/review_spans.*
+
+# Local editor/tool state
+.idea/
+.vscode/
